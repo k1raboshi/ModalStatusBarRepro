@@ -1,0 +1,9 @@
+﻿<ContentPage x:Class="ModalStatusBarRepro.MainPage"
+             Title="Main page">
+
+    <VerticalStackLayout Padding="30" Spacing="25">
+        <Label Text="Non-modal page: the status bar icons follow theme changes." />
+        <Button Text="Open modal page" Clicked="OnOpenModalClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>

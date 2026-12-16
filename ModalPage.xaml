@@ -1,0 +1,9 @@
+<ContentPage x:Class="ModalStatusBarRepro.ModalPage"
+             Shell.PresentationMode="ModalAnimated">
+
+    <VerticalStackLayout Padding="30" Spacing="25">
+        <Label Text="Modal page: switch the system theme now. The status bar icons keep the previous theme's colour." />
+        <Button Text="Close" Clicked="OnCloseClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>
